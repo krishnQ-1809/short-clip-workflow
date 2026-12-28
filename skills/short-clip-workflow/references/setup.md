@@ -4,7 +4,7 @@ Do this once, right after the skill is installed or the first time it runs in a 
 
 ## 1. Recommend, don't list
 
-Read [tools.md](tools.md). Ask what the clip should look like and which apps the user already knows, in one message. Then check the computer yourself:
+Read [tools.md](tools.md). Ask in one message: what the clip should look like, whose voice it should have (their own or AI), and which apps the user already knows. Then check the computer yourself:
 
 ```bash
 # Windows
@@ -13,7 +13,7 @@ powershell -NoProfile -Command "Get-CimInstance Win32_VideoController | Select-O
 system_profiler SPHardwareDataType SPDisplaysDataType
 ```
 
-Recommend one main tool and at most one alternative, and say why it fits this user and this computer. **Free tools first, in the look the user asked for.** The user makes the final choice. An app they already know and like beats your recommendation.
+Recommend one main tool and at most one alternative, and say why it fits this user and this computer. Recommend one voice in the same way. **Free tools first, in the look the user asked for.** The user makes the final choice. An app they already know and like beats your recommendation.
 
 Every path needs ffmpeg and Python 3, except script only, which needs nothing to install.
 

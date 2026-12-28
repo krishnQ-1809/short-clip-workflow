@@ -53,17 +53,39 @@ Three.js also runs in Remotion. Remotion is free for individuals, non-profits an
 | Manim | maths, diagrams, explainers |
 | Krita | drawing by hand, frame by frame |
 
-## Voice, captions and editing
+## Voice
+
+Recommend a voice in step 0, together with the look. Ask two things: which language, and whether the clip will earn money or promote something. If it will, or might later, use only the rows marked yes.
+
+| Choice | Cost | Commercial use | Thai | Good to know |
+|---|---|---|---|---|
+| **The user's own voice**, recorded in Audacity | free | yes | yes | start here. Needs a quiet room |
+| **VoxCPM2**, on the computer | free, open source (Apache 2.0) | yes | yes | needs an NVIDIA card with about 8 GB of memory. A voice can be described in words. Results change between runs, so make 2–3 takes |
+| **Gemini 3.8 Flash TTS**, online | free tier, then paid per use | check the current terms | yes | takes style directions. Google uses free-tier text to improve its products, so nothing private |
+| **Google Cloud Chirp 3 HD**, online | 1 million characters a month free, then paid | check the current terms | yes | needs a cloud account. Set a spending limit |
+| **Azure Speech**, online | 500,000 characters a month free | check the current terms | yes | needs a cloud account |
+| **ElevenLabs**, online | 10,000 credits a month free, paid from $6 a month | **paid plans only** | yes | acts emotions through tags. The free plan is for non-commercial use |
+| **Piper**, on the computer | free | depends on the voice. **The Thai voice: no** | one voice | light, runs without a graphics card. Good for timing drafts |
+
+How to choose:
+
+- Beginner, or a clip that will be posted for sure: own voice.
+- Doesn't want to use their own voice, has a strong NVIDIA card: VoxCPM2.
+- Weak computer: Gemini's free tier for tests, then check the terms before posting.
+- Needs strong acting and is happy to pay: ElevenLabs.
+- Only testing the timing: Piper, or a quick phone recording.
+
+Prices and limits were read in December 2026 and change often. Open the service's own pricing and terms pages before you recommend it, and say the cost. The user makes the account and enters any API key themselves. Keep keys in an environment variable, never in a project file.
+
+## Captions, sound and editing
 
 | Job | Free choice | Notes |
 |---|---|---|
-| Voice | the user's own voice, recorded in Audacity | best place to start: free and no licence problem |
-| AI voice on the computer | Piper | has many languages, Thai included. Its makers describe it as for personal use and research, and each voice has its own licence. Check before publishing |
 | Caption timing | faster-whisper | finds when each word is spoken. Fix the text by hand |
 | Sound levels, joining | ffmpeg | always needed |
 | Editing by hand | Shotcut, Kdenlive, or the free DaVinci Resolve | only if the user wants to edit by hand |
 
-Paid AI voice, image and video services change price and rules often. If the user wants one, open its pricing page first, check that the plan allows commercial use, and say the cost.
+For paid image or video services, do the same: check the price, check that the plan allows commercial use, and say the cost first.
 
 ## Install
 
@@ -82,5 +104,5 @@ Paid AI voice, image and video services change price and rules often. If the use
 | Kdenlive | `winget install --id KDE.Kdenlive -e` | `brew install --cask kdenlive` |
 
 - **HyperFrames** (needs Node.js 22.19 or newer, and ffmpeg): `npx hyperframes init my-video --resolution portrait`, then `npx hyperframes render`. For Three.js, load the `three` module in the page and redraw the scene from the paused GSAP timeline, never from a clock, so every frame renders the same.
-- **Python tools:** make a virtual environment in the project first, then `pip install manim`, `pip install faster-whisper` or `pip install piper-tts`.
+- **Python tools:** make a virtual environment in the project first, then `pip install manim`, `pip install faster-whisper`, `pip install piper-tts` or `pip install voxcpm`. VoxCPM2 also needs PyTorch with CUDA, and downloads a large model on first use: tell the user the size before you start.
 - **DaVinci Resolve:** download it from Blackmagic Design's website.
