@@ -1,0 +1,16 @@
+# งานส่วนตัว ไม่ขึ้น GitHub
+/my-style.md
+/clips/
+/assets/
+/renders/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.blend
+*.blend1
+.env
+.claude/
+__pycache__/
+.DS_Store
+Thumbs.db
