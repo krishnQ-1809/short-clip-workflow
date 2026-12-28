@@ -10,6 +10,15 @@ Make a narrated vertical short, from idea to finished file.
 
 **The one rule to remember:** this skill decides how the work is done. The style belongs to the user and lives in `my-style.md`.
 
+## Know where you are running
+
+This skill works in any assistant that reads skills. Check what you can do here before you promise anything:
+
+- **You can run commands and save files on the user's computer** (Claude Code, Codex, Antigravity and similar): do every step.
+- **You can't** (a chat on the web or a phone): do idea, storyboard, script, caption and video prompts in full, and give each file as a download or a copyable block. Keep the user's style in the chat, and ask them to save `my-style.md` and attach it next time. Explain tool installs and `ffmpeg` commands for the user to run. If you can run scripts in the chat, use `caption_check.py`; otherwise check the caption by hand against [storyboard.md](references/storyboard.md).
+
+Never say you installed, rendered or saved something you couldn't.
+
 ## Every time you start
 
 1. Look for `my-style.md` in the user's project.

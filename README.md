@@ -1,9 +1,9 @@
 # Short Clip Workflow
 
-Workflow ทำคลิปสั้นแนวตั้งแบบเล่าเรื่องด้วย Claude Code ตั้งแต่คิดไอเดียจนได้ไฟล์จบ
+Workflow ทำคลิปสั้นแนวตั้งแบบเล่าเรื่องด้วย AI ตั้งแต่คิดไอเดียจนได้ไฟล์จบ
 ใช้กับสไตล์ภาพและเครื่องมือตัดต่อแบบไหนก็ได้
 
-> **English:** A Claude Code skill for planning and making narrated vertical shorts. The skill files are in English; this page, the lessons, the example and the templates are in Thai. Bring your own style and tools.
+> **English:** An agent skill for planning and making narrated vertical shorts. Works in Claude Code, Codex, Antigravity, Claude, ChatGPT and Gemini. The skill files are in English; this page, the lessons, the example and the templates are in Thai. Bring your own style and tools.
 
 ## ภาพรวม
 
@@ -15,16 +15,26 @@ flowchart LR
   D --> E[5 ตรวจและส่ง]
 ```
 
-คุณตัดสินใจแค่ตอนเลือกเรื่อง อนุมัติ Storyboard และอนุมัติเสียง ที่เหลือ Claude ทำต่อจนจบ
+คุณตัดสินใจแค่ตอนเลือกเรื่อง อนุมัติ Storyboard และอนุมัติเสียง ที่เหลือ AI ทำต่อจนจบ
 
 ## เริ่มใช้
 
 **1. ติดตั้งสกิล**
 
-เปิด [Claude Code](https://claude.com/claude-code) ในโฟลเดอร์เปล่าสำหรับทำคลิป แล้วส่งข้อความนี้
+เลือกตามโปรแกรมที่ใช้
+
+| โปรแกรม | ทำได้ถึงไหน | ติดตั้ง |
+|---|---|---|
+| **Claude Code, Codex, Antigravity** | ครบทุกขั้น รวมถึงลงเครื่องมือและเรนเดอร์ | [ส่งข้อความเดียว](#claude-code-codex-antigravity) |
+| **Claude, Gemini, ChatGPT** (แชต) | ไอเดีย Storyboard บท แคปชัน และ prompt วิดีโอ | [อัปโหลดไฟล์](#claude-gemini-chatgpt) |
+
+### Claude Code, Codex, Antigravity
+
+เปิดโปรแกรมในโฟลเดอร์เปล่าสำหรับทำคลิป แล้วส่งข้อความนี้
 
 ```text
-ติดตั้งสกิลจาก https://github.com/krishnQ-1809/short-clip-workflow แล้วแนะนำเครื่องมือที่ต้องลงก่อนเริ่ม
+ติดตั้งสกิลจาก https://github.com/krishnQ-1809/short-clip-workflow
+แล้วแนะนำเครื่องมือที่ต้องลงก่อนเริ่ม
 ```
 
 <details>
@@ -32,16 +42,31 @@ flowchart LR
 
 ดาวน์โหลด repo นี้ (ปุ่ม **Code → Download ZIP**) แล้วก๊อปโฟลเดอร์ `skills/short-clip-workflow` ไปไว้ที่
 
-| ระบบ | ที่อยู่ |
-|---|---|
-| Windows | `C:\Users\<ชื่อผู้ใช้>\.claude\skills\` |
-| macOS, Linux | `~/.claude/skills/` |
+| โปรแกรม | Windows | macOS, Linux |
+|---|---|---|
+| Claude Code | `C:\Users\<ชื่อผู้ใช้>\.claude\skills\` | `~/.claude/skills/` |
+| Codex, Antigravity | `C:\Users\<ชื่อผู้ใช้>\.agents\skills\` | `~/.agents/skills/` |
+
+ถ้า Antigravity ไม่เจอ ให้ใช้ `.gemini/config/skills/` ในโฟลเดอร์ผู้ใช้แทน
+ถ้าสกิลไม่ขึ้น ให้ปิดแล้วเปิดโปรแกรมใหม่
 
 </details>
 
+### Claude, Gemini, ChatGPT
+
+| แอป | ไฟล์ | วิธีใส่ |
+|---|---|---|
+| **Claude** | [short-clip-workflow.zip](downloads/short-clip-workflow.zip) | เปิด Code execution ใน Settings → Capabilities แล้วไปที่ Plugins → Add → Upload plugin (บางบัญชีอยู่ที่ Customize → Skills) |
+| **Gemini** | [short-clip-workflow-gemini.zip](downloads/short-clip-workflow-gemini.zip) | หน้า Skills → Create → Upload |
+| **ChatGPT** | [short-clip-workflow.zip](downloads/short-clip-workflow.zip) | Plugins → แท็บ Skills → Add → Upload from your computer |
+| **ไม่มีเมนู Skills** | [short-clip-workflow-chat.md](downloads/short-clip-workflow-chat.md) | แนบไฟล์ในแชตใหม่ แล้วพิมพ์ "ทำตามไฟล์นี้" |
+
+กดชื่อไฟล์ แล้วกดปุ่มดาวน์โหลดมุมขวาบน
+ChatGPT ระบุว่าเมนูนี้มีในแพ็กเกจ Business, Enterprise, Healthcare และ Edu บัญชีส่วนตัวอาจไม่มี ให้ใช้ไฟล์แถวสุดท้าย
+
 **2. เตรียมเครื่องมือ**
 
-ไม่ต้องเลือกเอง Claude จะถามว่าอยากได้คลิปแบบไหน ดูสเปกเครื่อง แล้วแนะนำตัวที่เหมาะพร้อมเหตุผล และลงให้หลังจากคุณตกลงเท่านั้น
+ไม่ต้องเลือกเอง AI จะถามว่าอยากได้คลิปแบบไหน ดูสเปกเครื่อง แล้วแนะนำตัวที่เหมาะพร้อมเหตุผล และลงให้หลังจากคุณตกลงเท่านั้น
 
 | แนวคลิป | เหมาะกับ | เครื่องมือ | ราคา |
 |---|---|---|---|
@@ -57,17 +82,17 @@ flowchart LR
 <details>
 <summary>ใช้กับ Google Flow ยังไง</summary>
 
-1. ทำไอเดีย Storyboard และเสียงกับ Claude ตามปกติ
-2. Claude เขียน prompt ให้ทีละช็อต พร้อมบอกความยาวและเครดิตที่ต้องใช้
+1. ทำไอเดีย Storyboard และเสียงกับ AI ตามปกติ
+2. AI เขียน prompt ให้ทีละช็อต พร้อมบอกความยาวและเครดิตที่ต้องใช้
 3. คุณเอา prompt ไปวางใน Flow เลือกแนวตั้ง 9:16 แล้วโหลดช็อตที่ชอบ ตั้งชื่อ `shot-01.mp4`, `shot-02.mp4`
-4. เอาไฟล์มาไว้ในโฟลเดอร์งาน แล้ว Claude ตัด ต่อ ใส่เสียงและซับให้
+4. เอาไฟล์มาไว้ในโฟลเดอร์งาน แล้ว AI ตัด ต่อ ใส่เสียงและซับให้ (แอปแชตทำขั้นนี้ให้ไม่ได้ ต้องต่อเอง)
 
 แบบฟรีได้ 50 เครดิตต่อวัน คลิป 12 ช็อต ช็อตละ 3 วินาที แบบ 720p ใช้ราว 108 เครดิต หรือประมาณ 3 วัน ลองแบบ 360p ก่อนจะประหยัดกว่า
 ต้องอายุ 18 ปีขึ้นไป (ข้อมูลเดือนธันวาคม 2026)
 
 </details>
 
-Claude จะแนะนำเสียงพากย์ให้ด้วย
+AI จะแนะนำเสียงพากย์ให้ด้วย
 
 | เสียง | ราคา | ใช้หารายได้ได้ไหม | เหมาะกับ |
 |---|---|---|---|
@@ -98,7 +123,7 @@ Claude จะแนะนำเสียงพากย์ให้ด้วย
 
 ## ต้องมีอะไรบ้าง
 
-- [Claude Code](https://claude.com/claude-code)
+- โปรแกรม AI หนึ่งตัวจากตารางข้างบน
 - เสียงพากย์ของตัวเองหรือเสียง AI
 - เครื่องมือทำภาพที่เลือกในขั้น 2
 
@@ -108,8 +133,9 @@ Claude จะแนะนำเสียงพากย์ให้ด้วย
 |---|---|
 | [LEARN.md](LEARN.md) | แบบฝึก 6 บท สำหรับเรียนหรือสอน |
 | [ตัวอย่าง Storyboard](examples/rain-of-unsaid-words.md) | คลิป 30 วินาทีที่เขียนครบทุกช่อง |
-| [SKILL.md](skills/short-clip-workflow/SKILL.md) | ขั้นตอนหลักที่ Claude อ่าน (อังกฤษ) |
-| [references/](skills/short-clip-workflow/references/) | คู่มือแต่ละขั้นที่ Claude อ่าน (อังกฤษ) |
+| [SKILL.md](skills/short-clip-workflow/SKILL.md) | ขั้นตอนหลักที่ AI อ่าน (อังกฤษ) |
+| [references/](skills/short-clip-workflow/references/) | คู่มือแต่ละขั้นที่ AI อ่าน (อังกฤษ) |
+| [downloads/](downloads/) | ไฟล์สำหรับอัปโหลดในแอปแชต |
 | [my-style.md](skills/short-clip-workflow/templates/my-style.md) | แบบฟอร์มสไตล์ของคุณ |
 
 ## ปรับเป็นของตัวเอง
@@ -118,13 +144,23 @@ Claude จะแนะนำเสียงพากย์ให้ด้วย
 - **ขั้นตอน** แก้ใน `SKILL.md`
 - ตัวเลขในคู่มือเป็นค่าเริ่มต้น ถ้าคลิปของคุณบอกอีกอย่าง ให้เชื่อคลิปของคุณ
 
-## For Claude
+## For AI agents
 
 If a user asked you to install this skill:
 
-1. Copy `skills/short-clip-workflow` into the user's personal skills folder. If a folder with that name is already there, ask before replacing it.
+1. Copy the folder `skills/short-clip-workflow` into the user's personal skills folder. If a folder with that name is already there, ask before replacing it.
+
+   | You are | Folder |
+   |---|---|
+   | Claude Code | `~/.claude/skills/` |
+   | Codex | `~/.agents/skills/` |
+   | Antigravity | `~/.agents/skills/`, or `~/.gemini/config/skills/` if it isn't found there |
+   | another agent | your own skills folder, or `.agents/skills/` in the project |
+
 2. Read the installed `SKILL.md`, then start with `references/setup.md`: ask how they want to make pictures, check their computer, and recommend the tools before any clip work.
-3. If the skill doesn't show up, tell the user to run `/reload-skills` or restart Claude Code.
+3. If the skill doesn't show up, tell the user to restart the app.
+
+If you changed anything in `skills/`, run `python downloads/build.py` before you commit.
 
 ## ลิขสิทธิ์
 

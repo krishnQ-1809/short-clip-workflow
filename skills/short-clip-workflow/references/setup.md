@@ -1,5 +1,7 @@
 # Step 0: Set up the tools
 
+If you can't run commands on the user's computer, still recommend the tools, then guide the user through the commands one at a time and ask what they see.
+
 Do this once, right after the skill is installed or the first time it runs in a project. Assume the user has never installed anything. Use plain words and explain what each tool is for in one line.
 
 ## 1. Recommend, don't list
@@ -49,7 +51,7 @@ Use the commands in the "Install" part of [tools.md](tools.md).
 
 ## 5. Prove it works
 
-1. Run the check commands again. If a new tool isn't found, open a new terminal or restart Claude Code, because the old one doesn't know the new path yet.
+1. Run the check commands again. If a new tool isn't found, open a new terminal or restart the assistant's app, because the old one doesn't know the new path yet.
 2. Make a one-second test file:
 
 ```bash
