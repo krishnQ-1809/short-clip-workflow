@@ -1,6 +1,6 @@
 ---
 name: short-clip-workflow
-description: "Plan and make narrated vertical short clips (Reels, TikTok, Shorts) step by step: idea, one storyboard file, voice, build, check. Covers one-episode stories, funny rule lists ('5 rules of...') and world-rule stories ('In this town...'). Reads the user's own style from my-style.md and works with any video tool and any narration language. Checks and recommends the tools to install first. Use for tool setup, clip ideas, short scripts, storyboards, making a short or reel, and captions. Thai requests: 'เสนอไอเดียคลิป', 'คิดเรื่อง', 'เขียนบท', 'ทำ storyboard', 'ทำคลิปสั้น', 'แคปชัน', 'ตั้งไฟล์ my-style.md', 'ต้องลงโปรแกรมอะไรบ้าง'."
+description: "Plan and make narrated vertical short clips (Reels, TikTok, Shorts) step by step: idea, one storyboard file, voice, build, check. Covers one-episode stories, funny rule lists ('5 rules of...') and world-rule stories ('In this town...'). Reads the user's own style from my-style.md and works with any video tool and any narration language. Checks and recommends the tools to install first. Use for tool setup, clip ideas, short scripts, storyboards, making a short or reel, and captions. Thai requests: 'เสนอไอเดียคลิป', 'คิดเรื่อง', 'เขียนบท', 'ทำ storyboard', 'ทำคลิปสั้น', 'แคปชัน', 'ตั้งไฟล์ my-style.md', 'ต้องลงโปรแกรมอะไรบ้าง', 'ทำด้วย Google Flow', 'วิดีโอ AI'."
 license: MIT
 ---
 
@@ -28,7 +28,7 @@ Talk to the user in their language. The files in `templates/` are in Thai becaus
 | 1 | Idea | [idea.md](references/idea.md), [formats.md](references/formats.md) | the user picks a story |
 | 2 | Storyboard | [storyboard.md](references/storyboard.md), [camera-and-acting.md](references/camera-and-acting.md) | **the user approves** |
 | 3 | Voice | [voice.md](references/voice.md) | **the user approves** |
-| 4 | Build | [build.md](references/build.md) | every shot is rendered |
+| 4 | Build | [build.md](references/build.md). For AI video, also [ai-video.md](references/ai-video.md) | every shot is rendered |
 | 5 | Check and deliver | [build.md](references/build.md), "Check before you deliver" | every item passes |
 
 Read a guide when you reach its step, not all of them at the start.

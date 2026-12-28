@@ -8,7 +8,7 @@ Licences and requirements were checked in December 2026. Check the tool's own si
 
 ## How to recommend
 
-1. **Ask** what the clip should look like, and which apps they already know. Offer these looks in plain words: 3D characters, 3D graphics, Roblox, flat 2D, explainer, hand-drawn, AI video (usually paid), or script only for now.
+1. **Ask** what the clip should look like, and which apps they already know. Offer these looks in plain words: 3D characters, 3D graphics, Roblox, flat 2D, explainer, hand-drawn, AI video (free credits run out fast), or script only for now.
 2. **Check the computer yourself** (see [setup.md](setup.md)): system, memory, graphics card.
 3. **Match:**
 
@@ -22,7 +22,7 @@ Licences and requirements were checked in December 2026. Check the tool's own si
 | a weak computer, no graphics card | Three.js with simple shapes | Blender with a low-poly look and small test renders |
 | flat drawings, text, charts | HyperFrames | Manim for maths and diagrams |
 | hand-drawn animation | Krita | Blender (Grease Pencil) |
-| realistic short shots | an AI video service they choose (usually paid) | Blender |
+| realistic short shots, or no 3D skills | AI video, for example Google Flow (50 free credits a day). See [ai-video.md](ai-video.md) | Blender |
 | not sure yet | script only, then choose after the first storyboard | Blender |
 
 4. **Say it simply:** what you recommend, why it fits them, what is hard about it, and what gets installed.
