@@ -14,7 +14,7 @@ Make a narrated vertical short, from idea to finished file.
 
 1. Look for `my-style.md` in the user's project.
 2. If it is missing, copy [templates/my-style.md](templates/my-style.md) there.
-3. If its tools section names no path yet, do step 0 first: read [setup.md](references/setup.md), recommend the tools, and install what the user agrees to.
+3. If its tools section names no path yet, do step 0 first: read [setup.md](references/setup.md), recommend tools that fit the user (free ones first), and install what they agree to.
 4. Then help the user fill in the rest. Ask at most 3 questions at a time.
 5. For an empty field, use the default from the guides and say so. Never guess the user's style.
 
@@ -24,7 +24,7 @@ Talk to the user in their language. The files in `templates/` are in Thai becaus
 
 | # | Step | Read first | Done when |
 |---|---|---|---|
-| 0 | Tools (first time only) | [setup.md](references/setup.md) | the tools are tested, or the user chose to wait |
+| 0 | Tools (first time only) | [setup.md](references/setup.md), [tools.md](references/tools.md) | the tools are tested, or the user chose to wait |
 | 1 | Idea | [idea.md](references/idea.md), [formats.md](references/formats.md) | the user picks a story |
 | 2 | Storyboard | [storyboard.md](references/storyboard.md), [camera-and-acting.md](references/camera-and-acting.md) | **the user approves** |
 | 3 | Voice | [voice.md](references/voice.md) | **the user approves** |

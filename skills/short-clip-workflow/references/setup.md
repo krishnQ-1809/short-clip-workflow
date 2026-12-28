@@ -2,22 +2,24 @@
 
 Do this once, right after the skill is installed or the first time it runs in a project. Assume the user has never installed anything. Use plain words and explain what each tool is for in one line.
 
-## 1. Ask how they want to make the pictures
+## 1. Recommend, don't list
 
-One question. Recommend the path that fits the clips they describe. If they still don't know, start with script only and choose the picture tools after the first storyboard.
+Read [tools.md](tools.md). Ask what the clip should look like and which apps the user already knows, in one message. Then check the computer yourself:
 
-| Path | Tools | Good for | What you can do for them |
-|---|---|---|---|
-| **3D** | Blender, ffmpeg, Python | block or cartoon worlds | build and render scenes with Python scripts |
-| **Drawn with code** | Node.js, ffmpeg, Python, then HyperFrames or Remotion | graphics, text, flat drawings | build and render everything |
-| **AI video** | a paid service the user chooses, ffmpeg, Python | realistic insert shots | write the prompts. Ask before each paid run |
-| **Script only** | nothing | trying the workflow first | idea, script, storyboard, caption |
+```bash
+# Windows
+powershell -NoProfile -Command "Get-CimInstance Win32_VideoController | Select-Object Name; [math]::Round((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory/1GB)"
+# macOS
+system_profiler SPHardwareDataType SPDisplaysDataType
+```
 
-If the user already has an app they like, build the list around it.
+Recommend one main tool and at most one alternative, and say why it fits this user and this computer. **Free tools first, 3D by default.** The user makes the final choice. An app they already know and like beats your recommendation.
+
+Every path needs ffmpeg and Python 3, except script only, which needs nothing.
 
 ## 2. Check what is already there
 
-Check only the tools on the chosen path:
+Check only what the chosen path needs:
 
 ```bash
 ffmpeg -version
@@ -28,7 +30,7 @@ blender --version
 
 - On macOS and Linux, try `python3` too.
 - On Windows, `python` may only open the Microsoft Store. That means it is not installed.
-- Blender is often installed but not on the PATH. Look in the apps folder before you say it is missing.
+- Apps such as Blender and Godot are often installed but not on the PATH. Look in the apps folder before you say one is missing.
 
 ## 3. Show the list and ask once
 
@@ -38,12 +40,7 @@ Install only what the user agreed to. Don't add extras.
 
 ## 4. Install
 
-| Tool | Windows | macOS |
-|---|---|---|
-| ffmpeg | `winget install --id Gyan.FFmpeg -e` | `brew install ffmpeg` |
-| Python 3 | `winget install --id Python.Python.3.13 -e` | `brew install python@3.13` |
-| Node.js | `winget install --id OpenJS.NodeJS.LTS -e` | `brew install node` |
-| Blender | `winget install --id BlenderFoundation.Blender -e` | `brew install --cask blender` |
+Use the commands in the "Install" part of [tools.md](tools.md).
 
 - On Linux, use the system's package manager.
 - If `winget` or `brew` is missing or fails, give the link to the tool's official website and guide the user through it. Never download from anywhere else.
@@ -59,7 +56,7 @@ Install only what the user agreed to. Don't add extras.
 ffmpeg -y -f lavfi -i color=c=black:s=1080x1920:d=1 setup-test.mp4
 ```
 
-3. For Blender or a code tool, render one small still.
+3. Render one small still with the main tool, such as a cube with a light.
 4. Delete the test files.
 
 Report in one short table: works, or not yet and what to do next. Never say a tool works before you have run it. For an app you can't run yourself, ask the user to open it once.

@@ -4,13 +4,7 @@
 
 Use the path chosen in [setup.md](setup.md) and written in the tools section of `my-style.md`. If a tool is still missing, go back to setup before you build.
 
-| Tool | Good for |
-|---|---|
-| Blender | 3D with full control |
-| HyperFrames, Remotion | drawings, graphics and text made with code |
-| Roblox Studio | Roblox-style stories |
-| AI video | short insert shots. Costs money |
-| CapCut, Premiere, DaVinci Resolve | cutting footage and final assembly |
+To change tools, choose again with [tools.md](tools.md).
 
 ## An order that saves time
 
