@@ -19,7 +19,16 @@ flowchart LR
 
 ## เริ่มใช้
 
-**1. ติดตั้ง**
+**1. ติดตั้งสกิล**
+
+เปิด [Claude Code](https://claude.com/claude-code) ในโฟลเดอร์เปล่าสำหรับทำคลิป แล้วส่งข้อความนี้
+
+```text
+ติดตั้งสกิลจาก https://github.com/krishnQ-1809/short-clip-workflow แล้วแนะนำเครื่องมือที่ต้องลงก่อนเริ่ม
+```
+
+<details>
+<summary>หรือติดตั้งเอง</summary>
 
 ดาวน์โหลด repo นี้ (ปุ่ม **Code → Download ZIP**) แล้วก๊อปโฟลเดอร์ `skills/short-clip-workflow` ไปไว้ที่
 
@@ -28,15 +37,29 @@ flowchart LR
 | Windows | `C:\Users\<ชื่อผู้ใช้>\.claude\skills\` |
 | macOS, Linux | `~/.claude/skills/` |
 
-**2. ตั้งสไตล์ของคุณ**
+</details>
 
-เปิด Claude Code ในโฟลเดอร์งาน แล้วพิมพ์
+**2. เตรียมเครื่องมือ**
+
+Claude จะถามว่าอยากทำภาพแบบไหน เช็กว่าในเครื่องมีอะไรแล้ว และบอกว่าต้องลงอะไรเพิ่ม โดยจะลงให้หลังจากคุณตกลงเท่านั้น
+
+| แบบ | เครื่องมือหลัก | เหมาะกับ |
+|---|---|---|
+| **ง่าย** (แนะนำสำหรับมือใหม่) | CapCut | รูป ภาพวาด หรือคลิปจากมือถือ |
+| **3D** | Blender | โลกบล็อกหรือการ์ตูน |
+| **วาดด้วยโค้ด** | Node.js | กราฟิกและตัวหนังสือ |
+| **วิดีโอ AI** | บริการที่คุณเลือก (เสียเงิน) | ช็อตสั้นแบบสมจริง |
+| **เขียนบทอย่างเดียว** | ไม่ต้องลงอะไร | ลองดูก่อน |
+
+ทุกแบบยกเว้นแบบสุดท้ายใช้ `ffmpeg` กับ Python 3 ด้วย ทั้งคู่ฟรี
+
+**3. ตั้งสไตล์ของคุณ**
 
 ```text
 ใช้ short-clip-workflow ช่วยตั้งไฟล์ my-style.md ให้หน่อย
 ```
 
-**3. ทำคลิปแรก**
+**4. ทำคลิปแรก**
 
 ```text
 เสนอไอเดียคลิป 3 เรื่อง
@@ -47,11 +70,8 @@ flowchart LR
 ## ต้องมีอะไรบ้าง
 
 - [Claude Code](https://claude.com/claude-code)
-- โปรแกรมทำภาพหรือตัดต่อที่คุณถนัด
 - เสียงพากย์ของตัวเองหรือเสียง AI
-- `ffmpeg` สำหรับปรับเสียง และ Python 3 สำหรับตรวจแคปชัน
-
-ถ้าอยากได้แค่บทกับ Storyboard ใช้ Claude Code อย่างเดียวก็พอ
+- เครื่องมือทำภาพตามแบบที่เลือกในขั้น 2
 
 ## ในนี้มีอะไร
 
@@ -68,6 +88,14 @@ flowchart LR
 - **สไตล์** แก้ใน `my-style.md` ไม่ต้องแตะสกิล
 - **ขั้นตอน** แก้ใน `SKILL.md`
 - ตัวเลขในคู่มือเป็นค่าเริ่มต้น ถ้าคลิปของคุณบอกอีกอย่าง ให้เชื่อคลิปของคุณ
+
+## For Claude
+
+If a user asked you to install this skill:
+
+1. Copy `skills/short-clip-workflow` into the user's personal skills folder. If a folder with that name is already there, ask before replacing it.
+2. Read the installed `SKILL.md`, then start with `references/setup.md`: ask how they want to make pictures, check their computer, and recommend the tools before any clip work.
+3. If the skill doesn't show up, tell the user to run `/reload-skills` or restart Claude Code.
 
 ## ลิขสิทธิ์
 

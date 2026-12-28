@@ -2,7 +2,7 @@
 
 ## Choose a tool
 
-Use what the user already knows (the tools section of `my-style.md`).
+Use the path chosen in [setup.md](setup.md) and written in the tools section of `my-style.md`. If a tool is still missing, go back to setup before you build.
 
 | Tool | Good for |
 |---|---|
