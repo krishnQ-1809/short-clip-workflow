@@ -4,11 +4,10 @@ Do this once, right after the skill is installed or the first time it runs in a 
 
 ## 1. Ask how they want to make the pictures
 
-One question. If they don't know, recommend the first row.
+One question. Recommend the path that fits the clips they describe. If they still don't know, start with script only and choose the picture tools after the first storyboard.
 
 | Path | Tools | Good for | What you can do for them |
 |---|---|---|---|
-| **Easy** (recommended for beginners) | CapCut, ffmpeg, Python | photos, drawings or phone footage | script, voice files, caption file, shot list. The user edits in CapCut |
 | **3D** | Blender, ffmpeg, Python | block or cartoon worlds | build and render scenes with Python scripts |
 | **Drawn with code** | Node.js, ffmpeg, Python, then HyperFrames or Remotion | graphics, text, flat drawings | build and render everything |
 | **AI video** | a paid service the user chooses, ffmpeg, Python | realistic insert shots | write the prompts. Ask before each paid run |
@@ -29,7 +28,7 @@ blender --version
 
 - On macOS and Linux, try `python3` too.
 - On Windows, `python` may only open the Microsoft Store. That means it is not installed.
-- Blender and CapCut are often installed but not on the PATH. Look in the apps folder before you say they are missing.
+- Blender is often installed but not on the PATH. Look in the apps folder before you say it is missing.
 
 ## 3. Show the list and ask once
 
@@ -45,7 +44,6 @@ Install only what the user agreed to. Don't add extras.
 | Python 3 | `winget install --id Python.Python.3.13 -e` | `brew install python@3.13` |
 | Node.js | `winget install --id OpenJS.NodeJS.LTS -e` | `brew install node` |
 | Blender | `winget install --id BlenderFoundation.Blender -e` | `brew install --cask blender` |
-| CapCut | `winget install --id ByteDance.CapCut -e` | `brew install --cask capcut` |
 
 - On Linux, use the system's package manager.
 - If `winget` or `brew` is missing or fails, give the link to the tool's official website and guide the user through it. Never download from anywhere else.
@@ -64,7 +62,7 @@ ffmpeg -y -f lavfi -i color=c=black:s=1080x1920:d=1 setup-test.mp4
 3. For Blender or a code tool, render one small still.
 4. Delete the test files.
 
-Report in one short table: works, or not yet and what to do next. Never say a tool works before you have run it. For an app you can't run yourself, such as CapCut, ask the user to open it once.
+Report in one short table: works, or not yet and what to do next. Never say a tool works before you have run it. For an app you can't run yourself, ask the user to open it once.
 
 ## 6. Write it down
 
