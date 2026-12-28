@@ -2,13 +2,13 @@
 
 For step 0. Don't show this whole list to the user. Use it to recommend **one main tool and at most one alternative**, with a reason that fits this user.
 
-Free tools come first, and 3D is the default look. Mention a paid tool only when the user asks for it or nothing free can do the job.
+The user chooses the look: 3D, 2D, hand-drawn or AI video. Never assume 3D. Free tools come first. Recommend a paid tool only when the user asks for it or nothing free can do the job.
 
 Licences and requirements were checked in December 2026. Check the tool's own site again if the user will use it for a company.
 
 ## How to recommend
 
-1. **Ask** what the clip should look like, and which apps they already know.
+1. **Ask** what the clip should look like, and which apps they already know. Offer these looks in plain words: 3D characters, 3D graphics, Roblox, flat 2D, explainer, hand-drawn, AI video (usually paid), or script only for now.
 2. **Check the computer yourself** (see [setup.md](setup.md)): system, memory, graphics card.
 3. **Match:**
 
@@ -22,6 +22,7 @@ Licences and requirements were checked in December 2026. Check the tool's own si
 | a weak computer, no graphics card | Three.js with simple shapes | Blender with a low-poly look and small test renders |
 | flat drawings, text, charts | HyperFrames | Manim for maths and diagrams |
 | hand-drawn animation | Krita | Blender (Grease Pencil) |
+| realistic short shots | an AI video service they choose (usually paid) | Blender |
 | not sure yet | script only, then choose after the first storyboard | Blender |
 
 4. **Say it simply:** what you recommend, why it fits them, what is hard about it, and what gets installed.

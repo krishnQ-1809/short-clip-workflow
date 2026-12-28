@@ -13,9 +13,9 @@ powershell -NoProfile -Command "Get-CimInstance Win32_VideoController | Select-O
 system_profiler SPHardwareDataType SPDisplaysDataType
 ```
 
-Recommend one main tool and at most one alternative, and say why it fits this user and this computer. **Free tools first, 3D by default.** The user makes the final choice. An app they already know and like beats your recommendation.
+Recommend one main tool and at most one alternative, and say why it fits this user and this computer. **Free tools first, in the look the user asked for.** The user makes the final choice. An app they already know and like beats your recommendation.
 
-Every path needs ffmpeg and Python 3, except script only, which needs nothing.
+Every path needs ffmpeg and Python 3, except script only, which needs nothing to install.
 
 ## 2. Check what is already there
 
